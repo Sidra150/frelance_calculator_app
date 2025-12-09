@@ -11,14 +11,14 @@ if (keystorePropertiesFile.exists()) {
     keystoreProperties.load(FileInputStream(keystorePropertiesFile))
 }
 android {
-    namespace = "com.freelance_manager_calculator.app"
-    compileSdk = 36
-    ndkVersion = "27.0.12077973"
+    namespace = "com.softpac.dashlane"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = "29.0.13599879"
 
     defaultConfig {
-        applicationId = "com.freelance_manager_calculator.app"
-        minSdk = 23
-        targetSdk = 36
+        applicationId = "com.softpac.dashlane"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
